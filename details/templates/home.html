@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enter Username</title>
+    <style>
+        h2 
+        {color: blue;
+        text-align: center;
+        }
+        form
+        {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>Enter your username</h2>
+
+    <form action="{% url 'result' %}" method="get">
+        <label>Username:</label>
+        <input type="text" name="username" required>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
